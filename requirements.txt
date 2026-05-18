@@ -1,0 +1,2 @@
+# Core agent uses only the Python standard library.
+# Add external dependencies here if you integrate real APIs (e.g., web3, requests, httpx).

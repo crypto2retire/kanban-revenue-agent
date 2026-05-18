@@ -1,0 +1,5 @@
+2026-05-18 00:06:13,324 [INFO] --- Cycle 1/1 ---
+2026-05-18 00:06:13,324 [INFO] === Starting Agent Cycle ===
+2026-05-18 00:06:13,324 [INFO] Wallet balance: $100.00 | Compute remaining: $5.00
+2026-05-18 00:06:13,324 [WARNING] Kill switch active. Halting.
+2026-05-18 00:06:13,324 [INFO] === Agent Run Finished ===
